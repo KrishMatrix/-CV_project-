@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pkill -f \"streamlit run web_app.py\")",
+      "Bash(streamlit run:*)"
+    ]
+  }
+}
